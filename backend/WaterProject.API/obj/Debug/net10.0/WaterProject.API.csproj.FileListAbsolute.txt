@@ -188,6 +188,7 @@ C:\Users\William\Documents\.Personal Documents\.Winter 2026\Junior Core\IS 413\W
 C:\Users\William\Documents\.Personal Documents\.Winter 2026\Junior Core\IS 413\WaterProject\backend\WaterProject.API\obj\Debug\net10.0\WaterProject.API.csproj.CoreCompileInputs.cache
 C:\Users\William\Documents\.Personal Documents\.Winter 2026\Junior Core\IS 413\WaterProject\backend\WaterProject.API\obj\Debug\net10.0\WaterProject.API.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\William\Documents\.Personal Documents\.Winter 2026\Junior Core\IS 413\WaterProject\backend\WaterProject.API\obj\Debug\net10.0\WaterProject.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\William\Documents\.Personal Documents\.Winter 2026\Junior Core\IS 413\WaterProject\backend\WaterProject.API\obj\Debug\net10.0\WaterProject.API.sourcelink.json
 C:\Users\William\Documents\.Personal Documents\.Winter 2026\Junior Core\IS 413\WaterProject\backend\WaterProject.API\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\William\Documents\.Personal Documents\.Winter 2026\Junior Core\IS 413\WaterProject\backend\WaterProject.API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\William\Documents\.Personal Documents\.Winter 2026\Junior Core\IS 413\WaterProject\backend\WaterProject.API\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json

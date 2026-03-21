@@ -1,11 +1,28 @@
 import './App.css'
+import { useState } from 'react';
 import ProjectList from './ProjectList'
+import CategoryFilter from './CategoryFilter';
+import WelcomeBand from './WelcomeBand';
 
 function App() {
+  const [selectedCategories, setSelectedCategores] = useState<string[]>([]);
+
 
   return (
     <>
-      <ProjectList/>
+    <div className="container mt-4">
+      <div className="row bg-primary text-white">
+        <WelcomeBand />
+      </div>
+      <div className="row">
+        <div className="col-md-3">
+          <CategoryFilter selectedCategories={selectedCategories} onCheckboxChange={setSelectedCategores}/>
+        </div>
+        <div className="col-md-9">
+          <ProjectList selectedCategories={selectedCategories}/>
+        </div>
+      </div>
+    </div>
     </>
   )
 }
