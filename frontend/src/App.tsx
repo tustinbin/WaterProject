@@ -1,28 +1,26 @@
 import './App.css'
-import { useState } from 'react';
-import ProjectList from './ProjectList'
-import CategoryFilter from './CategoryFilter';
-import WelcomeBand from './WelcomeBand';
+import DonatePage from './pages/DonatePage';
+import ProjectsPage from './pages/ProjectsPage';
+import CartPage from './pages/CartPage';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { CartProvider } from './context/CartContext';
 
 function App() {
-  const [selectedCategories, setSelectedCategores] = useState<string[]>([]);
 
 
   return (
     <>
-    <div className="container mt-4">
-      <div className="row bg-primary text-white">
-        <WelcomeBand />
-      </div>
-      <div className="row">
-        <div className="col-md-3">
-          <CategoryFilter selectedCategories={selectedCategories} onCheckboxChange={setSelectedCategores}/>
-        </div>
-        <div className="col-md-9">
-          <ProjectList selectedCategories={selectedCategories}/>
-        </div>
-      </div>
-    </div>
+      <CartProvider>
+        <Router>
+        <Routes>
+          <Route path='/' element={<ProjectsPage/>}/>
+          <Route path='/projects' element={<ProjectsPage/>}/>
+          <Route path='/donate/:projectName/:projectId' element={<DonatePage/>}/>
+          <Route path='/cart' element={<CartPage/>}/>
+        </Routes>
+      </Router>
+      </CartProvider>
+
     </>
   )
 }
